@@ -19,6 +19,8 @@ Berbeda dengan bahasa pemrograman sisi server pada umumnya yang bersifat blockin
 1. Mengunduh installer yang telah disediakan untuk windows, sesuai dengan spesifikasi laptop/komputer.
 2. Buka halaman download Node.js dan klik tautan unduhan untuk Windows Installer.
 3. Jalankan installer dan ikuti panduannya seperti menginstal aplikasi lainnya pada Windows.
+
+![nodd](https://user-images.githubusercontent.com/62320587/76927678-394e9300-6912-11ea-892c-08ae695150f5.PNG)
 ![nodejs](https://user-images.githubusercontent.com/62320587/76925773-24bbcc00-690d-11ea-86ff-2258136081e9.png)
 
 
