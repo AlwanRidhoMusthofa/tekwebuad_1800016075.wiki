@@ -4,6 +4,14 @@ Membuat Aplikasi Buku Alamat Menggunakan Angular dan Codeigniter. Aplikasi yang 
 Membuat project baru melalui cmd dengan perintah
 ng new buku-alamat
 kemudian akan ada perintah lanjutannya Would you like to add Angular routing? (y/N) lalu pilih y dan untuk perintah Which stylesheet format would you like to use? pilih css
-lalu ng serve
+Lalu ng serve
+
+![3](https://user-images.githubusercontent.com/62320587/80948590-a1066200-8e1c-11ea-8703-387e6a857815.JPG)
 
 Di bagian akan tertulis localhost:4200, buka localhost tersebut di browser anda, jika berhasil maka anda akan dibawa ke halaman dasar project angular anda.
+
+# Memasang Template
+Kemudian langkah selanjutnya adalah memasang template, Pada poject kali ini kita akan menggunakan Material Desain sebagai framework UI. Material Desain (MD) merupakan framework UI yang dibangun oleh Google. Sebelum memasangnya, keluar dulu dari ng serve jika anda masih menjalankan project angular anda dengan cara ctrl+c kemudian pilih y.
+
+Jika sudah pastikan anda berada dalam folder project anda di cmd. Kemudian tuliskan perintah seperti yang ada dalam modul.
+Maka hasilnya akan seperti ini;
