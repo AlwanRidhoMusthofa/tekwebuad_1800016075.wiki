@@ -15,3 +15,7 @@ Kemudian langkah selanjutnya adalah memasang template, Pada poject kali ini kita
 
 Jika sudah pastikan anda berada dalam folder project anda di cmd. Kemudian tuliskan perintah seperti yang ada dalam modul.
 Maka hasilnya akan seperti ini;
+![4](https://user-images.githubusercontent.com/62320587/80948786-00fd0880-8e1d-11ea-8717-971aefb8e74a.JPG)
+![5](https://user-images.githubusercontent.com/62320587/80948795-05c1bc80-8e1d-11ea-8bf9-ea3021a08c71.JPG)
+![s](https://user-images.githubusercontent.com/62320587/80948807-0b1f0700-8e1d-11ea-95e5-8be4eea5a986.JPG)
+
